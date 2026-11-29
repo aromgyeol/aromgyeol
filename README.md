@@ -38,6 +38,7 @@
 - 네이버 지도: `https://map.naver.com/p/entry/place/1501246963`
 - 1:1 카카오톡 문의: `https://open.kakao.com/o/syUxveZi`
 - 샵 인스타그램: `https://www.instagram.com/eddybeauty_j.luri`
+- 슈가링 인스타그램: `https://www.instagram.com/sugar365_changwon/`
 - 아카데미 인스타그램: `https://www.instagram.com/eddy_academy_changwon`
 
 ## 색상
