@@ -34,7 +34,7 @@
 - 전화번호, 운영시간, 가격처럼 확인되지 않은 정보는 일부러 넣지 않았습니다. 확인된 내용만 추가해 주세요.
 - 네이버 예약: `https://booking.naver.com/booking/13/bizes/1111899`
 - 네이버 지도: `https://map.naver.com/p/entry/place/1501246963`
-- 스레드: `https://www.threads.com/@sugar365_changwon`
+- 1:1 카카오톡 문의: `https://open.kakao.com/o/syUxveZi`
 - 샵 인스타그램: `https://www.instagram.com/eddybeauty_j.luri`
 - 아카데미 인스타그램: `https://www.instagram.com/eddy_academy_changwon`
 
