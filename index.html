@@ -179,6 +179,16 @@ ul{padding:0;list-style:none}
 .creds b{display:block;font-family:var(--serif);font-size:1rem;font-weight:700;color:var(--ink)}
 .creds span{display:block;margin-top:4px;font-size:.83rem;color:var(--ink-mute)}
 .director-mark{display:none}
+.director-gallery{grid-column:1/-1;margin-top:clamp(26px,4vw,38px);padding-top:clamp(20px,3.2vw,30px);border-top:1px solid var(--line-soft);
+  display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dir-shot{position:relative;margin:0;border-radius:16px;overflow:hidden;aspect-ratio:3/4;background:var(--cream-deep);box-shadow:var(--shadow-sm)}
+.dir-shot img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.22,.61,.36,1)}
+.dir-shot--lead{grid-column:1/-1}
+.dir-gallery-note{margin-top:12px;font-family:var(--display);font-size:.76rem;letter-spacing:.26em;text-transform:uppercase;color:var(--ink-mute);text-align:right}
+.dir-gallery-note em{font-style:normal;font-family:var(--sans);letter-spacing:.02em;text-transform:none;font-size:.78rem}
+@media (hover:hover){
+  .dir-shot:hover img{transform:scale(1.025)}
+}
 
 /* ---------- portfolio ---------- */
 .ba-grid{display:grid;gap:18px;align-items:start}
@@ -277,6 +287,8 @@ ul{padding:0;list-style:none}
   .ba-grid{grid-template-columns:1fr 1fr;gap:20px}
   .ba-head h3{font-size:1.2rem}
   .ba{padding:16px}
+  .director-gallery{grid-template-columns:repeat(3,1fr);gap:14px}
+  .dir-shot--lead{grid-column:auto}
 }
 @media (min-width:1040px){
   .programs{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
@@ -438,6 +450,19 @@ ul{padding:0;list-style:none}
       <div class="director-mark reveal" aria-hidden="true">
         <img src="assets/aromgyeol-logo-cream.png" alt="" width="700" height="760" loading="lazy">
       </div>
+
+      <div class="director-gallery reveal">
+        <figure class="dir-shot dir-shot--lead">
+          <img src="assets/director-1.jpg" alt="김아름 원장 블랙 수트 스튜디오 프로필 — 턱을 괸 채 정면을 바라보는 모습" width="945" height="1260" loading="lazy" decoding="async">
+        </figure>
+        <figure class="dir-shot">
+          <img src="assets/director-2.jpg" alt="김아름 원장 블랙 수트 스튜디오 프로필 — 스툴에 앉아 있는 모습" width="945" height="1260" loading="lazy" decoding="async">
+        </figure>
+        <figure class="dir-shot">
+          <img src="assets/director-3.jpg" alt="김아름 원장 블랙 수트 스튜디오 프로필 — 두 손을 주머니에 넣고 선 정면 모습" width="945" height="1260" loading="lazy" decoding="async">
+        </figure>
+      </div>
+      <p class="dir-gallery-note reveal">Black Suit Studio <em>· 스튜디오 프로필</em></p>
     </div>
   </section>
 

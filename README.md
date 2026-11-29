@@ -10,7 +10,8 @@
 | 경로 | 내용 |
 | --- | --- |
 | `index.html` | 사이트 전체 (디자인·문구·링크) |
-| `assets/profile.jpg` | 김아름 원장 프로필 (히어로) |
+| `assets/profile.jpg` | 김아름 원장 프로필 (히어로·화이트 수트) |
+| `assets/director-1.jpg`, `director-2.jpg`, `director-3.jpg` | 김아름 원장 블랙 수트 스튜디오 프로필 3컷 (원장 소개 갤러리, 3:4 / 945×1260) |
 | `assets/aromgyeol-logo-cream.png` | 아롬결 로고 락업 · 크림(원장 소개 섹션) |
 | `assets/aromgyeol-logo-deep.png` | 아롬결 로고 락업 · 크림 딥(푸터) |
 | `assets/aromgyeol-logo.png` | 아롬결 로고 락업 · 크림 배경 보관본 |
