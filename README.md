@@ -1,0 +1,48 @@
+# 아롬결 AROM GYEOL — 김아름 원장
+
+창원 상남동 아롬결의 시술 안내 · 포트폴리오 원페이지 사이트입니다.
+
+- 공개 주소: https://aromgyeol.github.io/aromgyeol/
+- 구성: `index.html` 한 장 + `assets/` 이미지. 별도 빌드 없이 그대로 올리면 됩니다.
+
+## 폴더
+
+| 경로 | 내용 |
+| --- | --- |
+| `index.html` | 사이트 전체 (디자인·문구·링크) |
+| `assets/profile.jpg` | 김아름 원장 프로필 (히어로) |
+| `assets/aromgyeol-logo.png` | 아롬결 로고 (원장 소개·푸터) |
+| `assets/aromgyeol-mark.png` | 로고 마크 (헤더·파비콘) |
+| `assets/og-image.png` | 카톡·SNS 공유 미리보기 이미지 |
+| `assets/favicon-32.png`, `assets/apple-touch-icon.png` | 파비콘 |
+| `assets/sugaring-before.jpg` / `sugaring-after.jpg` | 인중 슈가링 전후 |
+| `assets/sugaring-underarm-before.jpg` / `-after.jpg` | 겨드랑이 슈가링 전후 |
+| `assets/brow-tattoo-before.jpg` / `-after.jpg` | 눈썹 반영구 전후 |
+| `assets/brow-men-before.jpg` / `-after.jpg` | 남성 눈썹 반영구 전후 |
+| `assets/brow-wax-before.jpg` / `-after.jpg` | 눈썹 왁싱 전후 |
+| `assets/lip-before.jpg` / `-after.jpg` | 입술 반영구 전후 |
+
+## 시술 전후 사진 바꾸기 / 추가하기
+
+- 세로 사진은 **4:5**(800×1000), 눈썹처럼 넓은 사진은 **4:1**(1000×250)로 맞추면 카드 프레임과 어긋나지 않습니다.
+- `index.html`의 `figure.ba-item` 안 `img`의 `src`만 바꾸면 됩니다.
+- 새 카드를 추가할 때는 기존 `article.ba` 하나를 복사해 제목·설명·이미지 경로를 바꾸고, 넓은 사진 카드에는 `ba--wide` 클래스를 붙입니다.
+- 고객 얼굴이 나오지 않도록 시술 부위만 담는 크롭을 유지해 주세요.
+
+## 문구·링크
+
+- 전화번호, 운영시간, 가격처럼 확인되지 않은 정보는 일부러 넣지 않았습니다. 확인된 내용만 추가해 주세요.
+- 네이버 예약: `https://booking.naver.com/booking/13/bizes/1111899`
+- 네이버 지도: `https://map.naver.com/p/entry/place/1501246963`
+- 스레드: `https://www.threads.com/@sugar365_changwon`
+- 샵 인스타그램: `https://www.instagram.com/eddybeauty_j.luri`
+- 아카데미 인스타그램: `https://www.instagram.com/eddy_academy_changwon`
+
+## 색상
+
+| 이름 | 값 |
+| --- | --- |
+| 크림 | `#FAF5F0` |
+| 크림 딥 | `#FAECE1` |
+| 딥브라운 (글자) | `#3D2E27` |
+| 로즈골드 | `#C08D74` / `#A9715A` |
