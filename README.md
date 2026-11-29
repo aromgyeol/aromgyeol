@@ -11,10 +11,12 @@
 | --- | --- |
 | `index.html` | 사이트 전체 (디자인·문구·링크) |
 | `assets/profile.jpg` | 김아름 원장 프로필 (히어로) |
-| `assets/aromgyeol-logo.png` | 아롬결 로고 (원장 소개·푸터) |
-| `assets/aromgyeol-mark.png` | 로고 마크 (헤더·파비콘) |
+| `assets/aromgyeol-logo-cream.png` | 아롬결 로고 락업 · 크림(원장 소개 섹션) |
+| `assets/aromgyeol-logo-deep.png` | 아롬결 로고 락업 · 크림 딥(푸터) |
+| `assets/aromgyeol-logo.png` | 아롬결 로고 락업 · 크림 배경 보관본 |
+| `assets/aromgyeol-mark.png` | 로고 마크(여자 옆얼굴 라인아트) · 헤더·히어로 배지 |
 | `assets/og-image.png` | 카톡·SNS 공유 미리보기 이미지 |
-| `assets/favicon-32.png`, `assets/apple-touch-icon.png` | 파비콘 |
+| `assets/favicon-32.png`, `assets/apple-touch-icon.png`, `assets/icon-192.png`, `assets/icon-512.png` | 파비콘·앱 아이콘 |
 | `assets/sugaring-before.jpg` / `sugaring-after.jpg` | 인중 슈가링 전후 |
 | `assets/sugaring-underarm-before.jpg` / `-after.jpg` | 겨드랑이 슈가링 전후 |
 | `assets/brow-tattoo-before.jpg` / `-after.jpg` | 눈썹 반영구 전후 |
